@@ -1,4 +1,4 @@
-import "./App.css;"
+import "./App.css";
 import MenuApp from "./components/MenuApp";
 
 function App(){
@@ -8,19 +8,19 @@ function App(){
       "menuItems": [
         {
           "itemId": 1,
-          "itemPrice": "10",
+          "itemPrice": "12",
           "itemName": "Tempura Udon",
-          "itemDescription": "Crispy tempura served over a bed of udon noodles."
+          "itemDescription": "Crispy tempura served over udon noodles."
         },
         {
           "itemId": 2,
-          "itemPrice": "14",
+          "itemPrice": "10",
           "itemName": "Grilled Teriyaki Chicken",
           "itemDescription": "Juicy grilled chicken glazed with teriyaki sauce."
         },
         {
           "itemId": 3,
-          "itemPrice": "19",
+          "itemPrice": "14",
           "itemName": "Tonkatsu",
           "itemDescription": "Crispy breaded pork cutlet served with rice and vegetables."
         },
@@ -32,8 +32,8 @@ function App(){
         {
           "itemId": 45,
           "itemPrice": "10",
-          "itemName": "Takiyaki",
-          "itemDescription": "Crispy Japanese street food with a savory sauce."
+          "itemName": "Taiyaki",
+          "itemDescription": "Fish-shaped cake filled with sweet red bean paste."
         },
         {
           "itemId": 47,
